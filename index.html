@@ -12,12 +12,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
     
-    <link rel="stylesheet" href="style.min.css"> <!-- Update to ?v(t+1) when CSS doesn't update -->
+    <link rel="stylesheet" href="style.min.css">
 
-    <script src="script.min.js" defer></script> <!-- Update to ?v(t+1) when JS doesn't update -->
+    <script src="script.min.js" defer></script>
 </head>
-
-<!-- Version Testing: big changes -->
 
 <body>
     <div class="container">
@@ -42,6 +40,29 @@
                 <section id="bio" class="fade-in-text delay-3">
                     <h2>Biography</h2>
                     <p>My name is Nicholas Harsell! Currently, I am an undergraduate student at James Madison University majoring in Mathematics and Quantitative Finance. Additionally, my broad passions led me to pick up minors in computer science, economics, computational analytics, and honors interdisciplinary studies, as well as university-sponsored research in theoretical development of algorithms and data collection through the College of Science and Mathematics and College of Business. My current focus is machine learning (specifically information-theoretic learning for neural networks) with additional research/interest in constrained optimization, algorithm design, fractal geometry, PINNs, and general numerical analysis and functional analysis. On this page, you can find my <a href="#" class="deep-link" data-target-page="page-home" data-target-id="exp-research">highlighted research experience</a>, <a href="#" class="deep-link" data-target-page="page-home" data-target-id="ec-involvement">other extracurricular involvement</a>, and some <a href="#" class="deep-link" data-target-page="page-home" data-target-id="pictures">pictures</a> from my time at JMU.</p>
+                </section>
+
+                <hr class="fade-in-text delay-3">
+                
+                <section id="announcements" class="scroll-reveal">
+                    <h2>Announcements</h2>
+                    <article id="sbcfw-preprint" class="project-card presentation-card">
+                        <div class="project-media">
+                            <a href="docs/sbcfw-general.pdf" target="_blank">
+                                <img src="images/sbcfw_img.png" alt="First page of SBCFW" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="project-info">
+                            <header>
+                                <h3>Preprint: A Block-Coordinate Frank-Wolfe Splitting Algorithm</h3>
+                                <!-- <h5>December 7th, 2026</h5> -->
+                            </header>
+                            <div class="project-content">
+                            <h4>Abstract</h4>
+                                <p>We provide a block-iterative version of the Split Conditional Gradient algorithm of Woodstock and Pokutta, newly allowing for only a subset of components to be activated via Linear Minimization Oracles (LMOs) at every iteration. This permits reducing the computational complexity of every iteration, and it allows for flexible block-iterative activation strategies that leverage a-priori knowledge about LMO runtimes. We prove that the distance to the feasible set and the Frank-Wolfe gap of our problem subsequentially converges at an \( O(\sqrt{\ln{t}}/t^{1/3}) \) rate after t iterations, yielding stationarity guarantees in nonconvex settings.</p>
+                            </div>
+                        </div>
+                    </article>
                 </section>
 
                 <hr class="fade-in-text delay-3">
@@ -261,8 +282,8 @@
 
                     <article class="project-card">
                         <div class="project-media">
-                            <a href="docs/frac_dim_perlin_handout.pdf" target="_blank">
-                                <img src="images/frac_slide_1.webp" alt="Slide 1 of Fractional Dimensions of Layered Perlin Noise" loading="lazy">
+                            <a href="docs/fracdim_slides.pdf" target="_blank">
+                                <img src="images/fracdim_img.webp" alt="Slide 1 of Fractional Dimensions of Layered Perlin Noise" loading="lazy">
                             </a>
                         </div>
                         <div class="project-info">
@@ -316,6 +337,40 @@
                             </header>
                             <div class="project-content">
                                 <p>This poster is on my work in developing a block-coordinate Frank-Wolfe splitting algorithm (FWSA), lowering the LMO-per-iteration requirement from \( m \) down to \( 1 \) per iteration for \( m \) constraint sets. Linked on the poster are slides created for a broader STEM audience, and therefore stray from the finer details and proofs.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="fracdim-sums" class="project-card presentation-card">
+                        <div class="project-media">
+                            <a href="docs/fracdim_slides.pdf" target="_blank">
+                                <img src="images/fracdim_img.webp" alt="Fractal Dimension Presentation" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="project-info">
+                            <header>
+                                <h3>Shenandoah Undergraduate Mathematics and Statistics Conference (SUMS)</h3>
+                                <h5>November 7th, 2026</h5>
+                            </header>
+                            <div class="project-content">
+                                <p>This presentation was on an exploration and characterization of the fractal dimension of Perlin noise. The main result was analytically finding a bound on the fractal dimension, and then empirically validating a bias-adjusted Fourier method for calculating the dimension of Perlin noise octaves.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article id="mimf-sums" class="project-card presentation-card">
+                        <div class="project-media">
+                            <a href="docs/dvib_poster.pdf" target="_blank">
+                                <img src="images/dvib_poster.webp" alt="Poster on Dynamic VIB" loading="lazy">
+                            </a>
+                        </div>
+                        <div class="project-info">
+                            <header>
+                                <h3>Shenandoah Undergraduate Mathematics and Statistics Conference (SUMS)</h3>
+                                <h5>November 7th, 2026</h5>
+                            </header>
+                            <div class="project-content">
+                                <p>This poster is on the Madison Institute for Mathematical Finance's work in developing a time-dependent Variational Information Bottleneck Structure. We view mutual information at any given time as a random variable which we condition via information about signal degredation, and derive a time-dependent objective to find a latent representation of the input time series for better imputation.</p>
                             </div>
                         </div>
                     </article>
